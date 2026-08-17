@@ -1,0 +1,12 @@
+{
+  "perguntas": [
+    {
+      "pergunta": "O Rio de Janeiro é a capital do Brasil?",
+      "resposta": false
+    },
+    {
+      "pergunta": "Brasília é a capital do Brasil?",
+      "resposta": true
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+html, body {
+  margin: 0;
+  padding: 0;
+}
+canvas {
+  display: block;
+}
+
+.pergunta {
+    width: 600px;
+    font-size: 30px;
+    text-align: center;
+    padding: 20px;
+}
